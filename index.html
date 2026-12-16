@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aadi Ray — Portfolio</title>
+<meta name="description" content="Aadi Ray: electrical engineering portfolio with hands-on projects, research, courses and code.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bp:light-dark(#1f45c9,#0e1d55);--bp2:light-dark(#2b54dc,#142770);--bg:light-dark(#f5f7ff,#0a1230);--card:light-dark(#fff,#111c45);--ink:light-dark(#121a33,#e8edff);--mute:light-dark(#4a5578,#a5b1d9);--line:light-dark(#d9e0f7,#24336e);--acc:light-dark(#e2531f,#ff7a45);--accInk:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+button,.btn{font:600 15px/1 Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:10px;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--bp);color:#fff;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:28px 28px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px;flex-wrap:wrap}
+.bar nav{display:flex;gap:4px;flex-wrap:wrap}
+.bar nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;opacity:.9}
+.bar nav a:hover{background:rgba(255,255,255,.12)}
+.mark{font:700 18px "Space Grotesk",sans-serif;text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(28px,6vw,72px) clamp(36px,6vw,80px)}
+.hero h1{font-size:clamp(40px,6vw,64px)}
+.tag{font-size:clamp(17px,2vw,20px);margin:16px 0 22px;opacity:.95;max-width:34ch}
+.about{opacity:.85;max-width:52ch;margin:0 0 24px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.cta .btn.solid{background:var(--acc);border-color:var(--acc);color:var(--accInk)}
+.art{width:100%;height:auto;display:block}
+.art .s{fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.art .f{fill:none;stroke:#ffb08f;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.art text{fill:#fff;font:500 13px Inter,sans-serif;opacity:.9}
+.art .dot{fill:#fff}
+.edbar{background:var(--acc);color:#fff;font-weight:600;font-size:14px;padding:10px 0}
+.edbar .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header>
+  <div class="wrap bar">
+    <a class="mark" href="#top" id="top">Aadi Ray</a>
+    <nav><a href="#projects">Projects</a><a href="#research">Research</a><a href="#courses">Courses</a><a href="#github">GitHub</a></nav>
+  </div>
+  <div class="wrap hero">
+    <div>
+      <h1 id="pName">Aadi Ray</h1>
+      <p class="tag" id="pTag">Future electrical engineer. I model things in code, then build them with my hands.</p>
+      <p class="about" id="pAbout"></p>
+      <div class="cta" id="pLinks"></div>
+    </div>
+    <svg class="art" viewBox="0 0 560 360" role="img" aria-label="Blueprint drawing: a battery, resistor, capacitor and LED circuit whose output becomes a star's light curve with a transit dip">
+      <path class="s" d="M40 90v-40h70"/>
+      <path class="s" d="M110 50l8-12 12 24 12-24 12 24 12-24 8 12h40"/>
+      <path class="s" d="M226 50h40M266 30v40M280 30v40M280 50h60"/>
+      <path class="s" d="M340 50v40M326 90l14 24 14-24z M326 114h28"/>
+      <path class="s" d="M340 114v26H40v-26M28 114h24M34 100h12M40 100v-10"/>
+      <path class="s" d="M362 92l14-10M366 104l14-10"/>
+      <text x="120" y="28">R1 220 Ω</text><text x="248" y="22">C1</text><text x="368" y="122">LED</text><text x="0" y="112">9 V</text>
+      <path class="s" d="M40 190v140h500" opacity=".7"/>
+      <path class="s" d="M40 330v6M140 330v6M240 330v6M340 330v6M440 330v6M540 330v6" opacity=".7"/>
+      <path class="f" d="M48 232c20-4 40 4 60 0s40 3 60 0 40 4 60 0 20 0 30 1l12 52h44l12-52c10-1 20-2 30-1s40-3 60 0 40 4 60 0 30 2 54 0"/>
+      <path class="s" d="M282 290h44" stroke-dasharray="4 5"/>
+      <text x="48" y="206">brightness</text><text x="276" y="312">transit</text><text x="470" y="354">time</text>
+      <circle class="dot" cx="340" cy="50" r="4"/><circle class="dot" cx="40" cy="140" r="4"/>
+    </svg>
+  </div>
+</header>
+
+<style>
+main section{padding-block:clamp(40px,6vw,72px);border-bottom:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.sh h2{font-size:clamp(32px,4vw,44px)}
+.sh p{margin:8px 0 0;color:var(--mute);max-width:60ch}
+.add{color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.pics{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;aspect-ratio:16/10;background:var(--bp2)}
+.pics img,.pics video{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.ph{aspect-ratio:16/10;background:var(--bp);display:grid;place-items:center;color:#fff;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:20px 20px;font:700 44px "Space Grotesk",sans-serif}
+.cb{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--mute)}
+.pill{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px;color:var(--mute)}
+.st{color:var(--acc);font-weight:600}
+.card h3{font-size:22px}
+.card p{margin:0}
+.links{display:flex;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.links a{color:var(--acc);font-weight:600;text-decoration:none}
+.links a:hover{text-decoration:underline}
+.own{display:flex;gap:8px;border-top:1px solid var(--line);padding:12px 20px}
+.own button{min-height:40px;font-size:14px;padding:0 14px}
+.own .del{color:var(--acc)}
+.empty{border:1.5px dashed var(--line);border-radius:14px;padding:28px;color:var(--mute);text-align:center}
+.list .card{flex-direction:row;align-items:stretch}
+.list .cb{padding:16px 20px}
+.gh{display:flex;gap:18px;align-items:center;background:var(--bp);color:#fff;border-radius:14px;padding:22px;margin-bottom:20px;flex-wrap:wrap;justify-content:space-between}
+.gh b{font:700 24px "Space Grotesk",sans-serif}
+.gh .btn{border-color:#fff}
+.note{font-size:13px;color:var(--mute);margin:0 0 16px}
+footer{padding:40px 0;color:var(--mute);font-size:14px}
+</style>
+<main>
+  <section id="projects"><div class="wrap">
+    <div class="sh"><div><h2>Hands-on projects</h2><p>Things I've built: circuits, devices and code you can run.</p></div></div>
+        <div class="grid" id="list-project"></div>
+  </div></section>
+  <section id="research"><div class="wrap">
+    <div class="sh"><div><h2>Research</h2><p>Papers, studies and presentations.</p></div></div>
+    <div class="grid" id="list-research"></div>
+  </div></section>
+  <section id="courses"><div class="wrap">
+    <div class="sh"><div><h2>Courses</h2><p>Classes I've taken outside school.</p></div></div>
+    <div class="grid list" id="list-course"></div>
+  </div></section>
+  <section id="github"><div class="wrap">
+    <div class="sh"><div><h2>GitHub</h2><p>Source code for my projects.</p></div></div>
+    <div id="ghCard"></div>
+    <div class="grid" id="list-repo"></div>
+  </div></section>
+</main>
+<footer><div class="wrap">© <span id="yr"></span> <span id="fName">Aadi Ray</span></div></footer>
+
+<script src="content.js"></script>
+<script>
+{
+const SITE=window.SITE||{profile:{},items:[]};
+const profile=SITE.profile||{},items=SITE.items||[];
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const okUrl=u=>/^https:\/\//i.test(u||'');
+const local=u=>/^(images|files)\/[\w.\- ]+$/.test(u||'');
+const KINDS={project:'projects',research:'research',course:'courses',repo:'github'};
+$('yr').textContent=new Date().getFullYear();
+const p=profile,name=p.name||'Aadi Ray';
+document.title=name+' — Portfolio';
+$('pName').textContent=name;$('fName').textContent=name;document.querySelector('.mark').textContent=name;
+$('pTag').textContent=p.tagline||'';$('pAbout').textContent=p.about||'';
+const L=[];
+if(p.github)L.push(`<a class="btn solid" href="https://github.com/${encodeURIComponent(p.github)}" target="_blank" rel="noopener">GitHub</a>`);
+if(local(p.cv))L.push(`<a class="btn" href="${esc(p.cv)}" target="_blank" rel="noopener">Resume (PDF)</a>`);
+if(okUrl(p.linkedin))L.push(`<a class="btn" href="${esc(p.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>`);
+if(p.email)L.push(`<a class="btn" href="mailto:${esc(p.email)}">${esc(p.email)}</a>`);
+$('pLinks').innerHTML=L.join('');
+$('ghCard').innerHTML=p.github?`<div class="gh"><div><div style="opacity:.8;font-size:14px">github.com/</div><b>${esc(p.github)}</b></div><a class="btn" href="https://github.com/${encodeURIComponent(p.github)}" target="_blank" rel="noopener">Open my GitHub profile</a></div>`:'';
+function card(it){
+  const pics=(it.pics||[]).filter(local).map(u=>/\.(mp4|webm)$/i.test(u)?`<video src="${esc(u)}" controls preload="metadata"></video>`:`<img src="${esc(u)}" alt="${esc(it.title)}" loading="lazy">`).join('');
+  const head=it.kind==='course'?'':pics?`<div class="pics">${pics}</div>`:(it.kind==='project'?`<div class="ph" aria-hidden="true">${esc((it.title||'?').trim()[0]||'?')}</div>`:'');
+  const tools=(it.tools||'').split(',').map(t=>t.trim()).filter(Boolean).map(t=>`<span class="pill">${esc(t)}</span>`).join('');
+  const links=[];
+  if(okUrl(it.link))links.push(`<a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.linkText||'Open link')} →</a>`);
+  if(local(it.pdf))links.push(`<a href="${esc(it.pdf)}" target="_blank" rel="noopener">Read PDF →</a>`);
+  const meta=[it.where&&esc(it.where),it.date&&esc(it.date),it.status&&`<span class="st">${esc(it.status)}</span>`].filter(Boolean).join(' · ');
+  return `<article class="card">${head}<div class="cb"><div class="meta">${meta}</div><h3>${esc(it.title)}</h3>${it.summary?`<p>${esc(it.summary)}</p>`:''}${tools?`<div class="meta">${tools}</div>`:''}${links.length?`<div class="links">${links.join('')}</div>`:''}</div></article>`;
+}
+for(const k in KINDS){
+  const list=items.filter(i=>i.kind===k);
+  $('list-'+k).innerHTML=list.map(card).join('')||(k==='project'?'<div class="empty">New builds coming soon.</div>':'');
+  if(!list.length&&k!=='project'&&!(k==='repo'&&p.github))$(KINDS[k]).classList.add('hide');
+}
+}
+</script>
+</body>
+</html>
