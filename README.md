@@ -1,1 +1,1 @@
-Put project photos and short videos here (JPG, PNG, WebP, MP4). Then list them in content.js, e.g. pics: ["images/my-photo.jpg"].
+Put PDFs here (papers, certificates, resume). Then list them in content.js, e.g. pdf: "files/exoplanet-paper.pdf" or cv: "files/resume.pdf".
