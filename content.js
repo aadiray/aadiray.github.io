@@ -43,11 +43,11 @@ window.SITE = {
     // ---------- RESEARCH ----------
     {
       kind: "research",
-      title: "How faint a planet can TESS find?",
-      where: "Independent project", date: "2026", status: "In progress",
-      summary: "An injection-recovery study on real NASA Transiting Exoplanet Survey Satellite light curves: I inject synthetic transits of known depth and period, run a transit search and check whether they are recovered. On my validation star, detection cut off sharply between 650 and 700 parts per million at a 3.5-day period, and every failed recovery returned the same spurious 6.269-day period.",
-      tools: "Python, lightkurve, pandas, Jupyter",
-      link: "", linkText: "", pics: [], pdf: ""
+      title: "A known planet sets the detection floor: pi Mensae",
+      where: "Independent project", date: "December 2026", status: "Paper written",
+      summary: "An injection-recovery study of NASA TESS data for pi Mensae, home of TESS's first planet. My pipeline independently re-detects pi Mensae c, and shows that the planet sets the search's detection floor: with it left in, injected transits are only found at 250 parts per million and deeper; masking it lowers that to 70 parts per million.",
+      tools: "Python, lightkurve, astropy, LaTeX",
+      link: "https://github.com/aadiray/exoplanet-injection-recovery", linkText: "View code", pics: [], pdf: "files/pi-mensae-injection-recovery.pdf"
     },
     {
       kind: "research",
@@ -80,7 +80,7 @@ window.SITE = {
       kind: "repo",
       title: "exoplanet-injection-recovery",
       where: "Python", date: "", status: "",
-      summary: "Pipeline for measuring transit-detection sensitivity on TESS light curves.",
+      summary: "Injection-recovery pipeline for TESS light curves, applied to pi Mensae.",
       tools: "",
       link: "https://github.com/aadiray/exoplanet-injection-recovery", linkText: "View on GitHub",
       pics: [], pdf: ""
